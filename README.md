@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/NBAkiranandan/Leetcode/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/NBAkiranandan/Leetcode/tree/master/0342-power-of-four) |
 | [1323-maximum-69-number](https://github.com/NBAkiranandan/Leetcode/tree/master/1323-maximum-69-number) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/NBAkiranandan/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 ## Hash Table
 |  |
 | ------- |
