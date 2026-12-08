@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/NBAkiranandan/Leetcode/tree/master/0013-roman-to-integer) |
 | [0771-jewels-and-stones](https://github.com/NBAkiranandan/Leetcode/tree/master/0771-jewels-and-stones) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/NBAkiranandan/Leetcode/tree/master/2264-largest-3-same-digit-number-in-string) |
+| [3707-equal-score-substrings](https://github.com/NBAkiranandan/Leetcode/tree/master/3707-equal-score-substrings) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -39,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/NBAkiranandan/Leetcode/tree/master/1920-build-array-from-permutation) |
+## Prefix Sum
+|  |
+| ------- |
+| [3707-equal-score-substrings](https://github.com/NBAkiranandan/Leetcode/tree/master/3707-equal-score-substrings) |
 <!---LeetCode Topics End-->
