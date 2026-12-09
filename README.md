@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/NBAkiranandan/Leetcode/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/NBAkiranandan/Leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/NBAkiranandan/Leetcode/tree/master/0342-power-of-four) |
@@ -160,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0401-binary-watch](https://github.com/NBAkiranandan/Leetcode/tree/master/0401-binary-watch) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/NBAkiranandan/Leetcode/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
