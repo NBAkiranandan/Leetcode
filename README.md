@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/NBAkiranandan/Leetcode/tree/master/0342-power-of-four) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/NBAkiranandan/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/NBAkiranandan/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1323-maximum-69-number](https://github.com/NBAkiranandan/Leetcode/tree/master/1323-maximum-69-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/NBAkiranandan/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1925-count-square-sum-triples](https://github.com/NBAkiranandan/Leetcode/tree/master/1925-count-square-sum-triples) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/NBAkiranandan/Leetcode/tree/master/0118-pascals-triangle) |
 | [0268-missing-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/NBAkiranandan/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/NBAkiranandan/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1920-build-array-from-permutation](https://github.com/NBAkiranandan/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NBAkiranandan/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Simulation
