@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/NBAkiranandan/Leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/NBAkiranandan/Leetcode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/NBAkiranandan/Leetcode/tree/master/0389-find-the-difference) |
+| [0401-binary-watch](https://github.com/NBAkiranandan/Leetcode/tree/master/0401-binary-watch) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/NBAkiranandan/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Recursion
 |  |
@@ -153,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/NBAkiranandan/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0206-reverse-linked-list](https://github.com/NBAkiranandan/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/NBAkiranandan/Leetcode/tree/master/0876-middle-of-the-linked-list) |
+## Backtracking
+|  |
+| ------- |
+| [0401-binary-watch](https://github.com/NBAkiranandan/Leetcode/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
