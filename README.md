@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/NBAkiranandan/Leetcode/tree/master/0771-jewels-and-stones) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/NBAkiranandan/Leetcode/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [3707-equal-score-substrings](https://github.com/NBAkiranandan/Leetcode/tree/master/3707-equal-score-substrings) |
+| [3838-weighted-word-mapping](https://github.com/NBAkiranandan/Leetcode/tree/master/3838-weighted-word-mapping) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -62,11 +63,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/NBAkiranandan/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1920-build-array-from-permutation](https://github.com/NBAkiranandan/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NBAkiranandan/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3838-weighted-word-mapping](https://github.com/NBAkiranandan/Leetcode/tree/master/3838-weighted-word-mapping) |
 ## Simulation
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/NBAkiranandan/Leetcode/tree/master/0258-add-digits) |
 | [1920-build-array-from-permutation](https://github.com/NBAkiranandan/Leetcode/tree/master/1920-build-array-from-permutation) |
+| [3838-weighted-word-mapping](https://github.com/NBAkiranandan/Leetcode/tree/master/3838-weighted-word-mapping) |
 ## Prefix Sum
 |  |
 | ------- |
