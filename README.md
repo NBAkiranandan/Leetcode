@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/NBAkiranandan/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/NBAkiranandan/Leetcode/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/NBAkiranandan/Leetcode/tree/master/0771-jewels-and-stones) |
+| [0944-delete-columns-to-make-sorted](https://github.com/NBAkiranandan/Leetcode/tree/master/0944-delete-columns-to-make-sorted) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/NBAkiranandan/Leetcode/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [3707-equal-score-substrings](https://github.com/NBAkiranandan/Leetcode/tree/master/3707-equal-score-substrings) |
 | [3838-weighted-word-mapping](https://github.com/NBAkiranandan/Leetcode/tree/master/3838-weighted-word-mapping) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/NBAkiranandan/Leetcode/tree/master/0118-pascals-triangle) |
 | [0268-missing-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/NBAkiranandan/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0944-delete-columns-to-make-sorted](https://github.com/NBAkiranandan/Leetcode/tree/master/0944-delete-columns-to-make-sorted) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/NBAkiranandan/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/NBAkiranandan/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1920-build-array-from-permutation](https://github.com/NBAkiranandan/Leetcode/tree/master/1920-build-array-from-permutation) |
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/NBAkiranandan/Leetcode/tree/master/1025-divisor-game) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0944-delete-columns-to-make-sorted](https://github.com/NBAkiranandan/Leetcode/tree/master/0944-delete-columns-to-make-sorted) |
 <!---LeetCode Topics End-->
