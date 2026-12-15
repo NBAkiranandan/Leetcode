@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/NBAkiranandan/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1025-divisor-game](https://github.com/NBAkiranandan/Leetcode/tree/master/1025-divisor-game) |
 | [1103-distribute-candies-to-people](https://github.com/NBAkiranandan/Leetcode/tree/master/1103-distribute-candies-to-people) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NBAkiranandan/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/NBAkiranandan/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1323-maximum-69-number](https://github.com/NBAkiranandan/Leetcode/tree/master/1323-maximum-69-number) |
 | [1486-xor-operation-in-an-array](https://github.com/NBAkiranandan/Leetcode/tree/master/1486-xor-operation-in-an-array) |
