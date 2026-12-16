@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/NBAkiranandan/Leetcode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/NBAkiranandan/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/NBAkiranandan/Leetcode/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/NBAkiranandan/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/NBAkiranandan/Leetcode/tree/master/0342-power-of-four) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/NBAkiranandan/Leetcode/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/NBAkiranandan/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/NBAkiranandan/Leetcode/tree/master/0389-find-the-difference) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/NBAkiranandan/Leetcode/tree/master/0027-remove-element) |
+| [0202-happy-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0202-happy-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/NBAkiranandan/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0832-flipping-an-image](https://github.com/NBAkiranandan/Leetcode/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/NBAkiranandan/Leetcode/tree/master/0876-middle-of-the-linked-list) |
@@ -289,4 +292,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/NBAkiranandan/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
