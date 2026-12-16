@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/NBAkiranandan/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/NBAkiranandan/Leetcode/tree/master/0342-power-of-four) |
+| [0728-self-dividing-numbers](https://github.com/NBAkiranandan/Leetcode/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/NBAkiranandan/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1025-divisor-game](https://github.com/NBAkiranandan/Leetcode/tree/master/1025-divisor-game) |
 | [1103-distribute-candies-to-people](https://github.com/NBAkiranandan/Leetcode/tree/master/1103-distribute-candies-to-people) |
