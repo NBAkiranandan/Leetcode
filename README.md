@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/NBAkiranandan/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/NBAkiranandan/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1331-rank-transform-of-an-array](https://github.com/NBAkiranandan/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/NBAkiranandan/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/NBAkiranandan/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/NBAkiranandan/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/NBAkiranandan/Leetcode/tree/master/1920-build-array-from-permutation) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/NBAkiranandan/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/NBAkiranandan/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/NBAkiranandan/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/NBAkiranandan/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/NBAkiranandan/Leetcode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NBAkiranandan/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Newton's Method
