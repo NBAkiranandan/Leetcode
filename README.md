@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/NBAkiranandan/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/NBAkiranandan/Leetcode/tree/master/0415-add-strings) |
 | [0771-jewels-and-stones](https://github.com/NBAkiranandan/Leetcode/tree/master/0771-jewels-and-stones) |
+| [0796-rotate-string](https://github.com/NBAkiranandan/Leetcode/tree/master/0796-rotate-string) |
 | [0944-delete-columns-to-make-sorted](https://github.com/NBAkiranandan/Leetcode/tree/master/0944-delete-columns-to-make-sorted) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/NBAkiranandan/Leetcode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/NBAkiranandan/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -337,4 +338,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/NBAkiranandan/Leetcode/tree/master/2251-number-of-flowers-in-full-bloom) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/NBAkiranandan/Leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
