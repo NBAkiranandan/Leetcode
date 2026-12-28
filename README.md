@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/NBAkiranandan/Leetcode/tree/master/3838-weighted-word-mapping) |
 | [3894-traffic-signal-color](https://github.com/NBAkiranandan/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/NBAkiranandan/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/NBAkiranandan/Leetcode/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NBAkiranandan/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NBAkiranandan/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3983-subsequence-after-one-replacement](https://github.com/NBAkiranandan/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/NBAkiranandan/Leetcode/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/NBAkiranandan/Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/NBAkiranandan/Leetcode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NBAkiranandan/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/NBAkiranandan/Leetcode/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Memoization
 |  |
 | ------- |
