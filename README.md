@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NBAkiranandan/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/NBAkiranandan/Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [3894-traffic-signal-color](https://github.com/NBAkiranandan/Leetcode/tree/master/3894-traffic-signal-color) |
+| [3996-even-number-of-knight-moves](https://github.com/NBAkiranandan/Leetcode/tree/master/3996-even-number-of-knight-moves) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/NBAkiranandan/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Hash Table
 |  |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2251-number-of-flowers-in-full-bloom](https://github.com/NBAkiranandan/Leetcode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NBAkiranandan/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3838-weighted-word-mapping](https://github.com/NBAkiranandan/Leetcode/tree/master/3838-weighted-word-mapping) |
+| [3996-even-number-of-knight-moves](https://github.com/NBAkiranandan/Leetcode/tree/master/3996-even-number-of-knight-moves) |
 ## Simulation
 |  |
 | ------- |
