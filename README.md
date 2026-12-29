@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/NBAkiranandan/Leetcode/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/NBAkiranandan/Leetcode/tree/master/0338-counting-bits) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/NBAkiranandan/Leetcode/tree/master/0066-plus-one) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/NBAkiranandan/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/NBAkiranandan/Leetcode/tree/master/0118-pascals-triangle) |
+| [0136-single-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/NBAkiranandan/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NBAkiranandan/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0179-largest-number](https://github.com/NBAkiranandan/Leetcode/tree/master/0179-largest-number) |
