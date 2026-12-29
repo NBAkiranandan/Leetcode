@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2251-number-of-flowers-in-full-bloom](https://github.com/NBAkiranandan/Leetcode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/NBAkiranandan/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3838-weighted-word-mapping](https://github.com/NBAkiranandan/Leetcode/tree/master/3838-weighted-word-mapping) |
+| [3979-maximum-valid-pair-sum](https://github.com/NBAkiranandan/Leetcode/tree/master/3979-maximum-valid-pair-sum) |
 | [3996-even-number-of-knight-moves](https://github.com/NBAkiranandan/Leetcode/tree/master/3996-even-number-of-knight-moves) |
 ## Simulation
 |  |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/NBAkiranandan/Leetcode/tree/master/1925-count-square-sum-triples) |
+| [3979-maximum-valid-pair-sum](https://github.com/NBAkiranandan/Leetcode/tree/master/3979-maximum-valid-pair-sum) |
 ## Sorting
 |  |
 | ------- |
