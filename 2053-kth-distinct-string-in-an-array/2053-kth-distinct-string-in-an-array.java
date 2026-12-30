@@ -4,7 +4,6 @@ class Solution {
         for(String s:arr){
             mp.put(s,mp.getOrDefault(s,0)+1);
         }
-        int cnt=1;
         for(String s:arr){
             if(mp.get(s)==1){
                 k--;
